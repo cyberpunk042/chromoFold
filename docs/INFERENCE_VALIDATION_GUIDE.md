@@ -2,6 +2,8 @@
 
 **Research and integration proposal — not a claim that Stock vLLM/llama.cpp or a production ChromoFold backend already delivers additional tokens/s.** This guide complements the [visual guide](VISUAL_GUIDE.md), [searchable workloads](SEARCHABLE_WORKLOADS.md), [engine measurements](RESULTS.md), and [constitution](../specs/00-constitution.md).
 
+For a command-by-command lab, including expected correctness markers, a native C client, GPU-specific setup and real inference baseline collection, follow the [hands-on tutorial](TUTORIAL.md).
+
 ## 1. The conclusion: complementary optimization layers
 
 A model architecture determines what computations are necessary. Its numerical representation determines how parameters and activations are stored and consumed. The inference runtime schedules those operations. ChromoFold can integrate with the runtime to change the representation, placement, searchability and reuse of information.
