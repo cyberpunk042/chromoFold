@@ -153,6 +153,7 @@ Start at the top and go as deep as you like:
 | Understand the idea in plain English | **this README** |
 | Look up any unfamiliar term | [`docs/GLOSSARY.md`](docs/GLOSSARY.md) |
 | Explore the motivation, mechanisms, applications and measured limitations with diagrams | [`docs/VISUAL_GUIDE.md`](docs/VISUAL_GUIDE.md) |
+| Understand how to integrate with inference runtimes and validate real performance | [`docs/INFERENCE_VALIDATION_GUIDE.md`](docs/INFERENCE_VALIDATION_GUIDE.md) |
 | Understand how the pieces fit together | [`docs/CONCEPTS.md`](docs/CONCEPTS.md) |
 | See every result explained, with caveats | [`docs/RESULTS.md`](docs/RESULTS.md) |
 | See the guiding principles (the "rules") | [`specs/00-constitution.md`](specs/00-constitution.md) |
